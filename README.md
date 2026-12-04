@@ -12,3 +12,9 @@ npm run dev      # http://localhost:3000
 npm test         # unit tests (Vitest)
 npm run build    # production build
 ```
+
+## Live site
+
+https://ethanetexplorer.github.io/scom-sim-lab/
+
+Every push to `main` runs the tests and redeploys the site through GitHub Actions (`.github/workflows/pages.yml`).
